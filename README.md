@@ -1,8 +1,8 @@
-
 # Hi, main Shekhar 👋
 
 Nanhey sitara ✨
 
-- 💻 Main coding seekh raha hoon
-- 🌱 Naye projects bana raha hoon
+- 📱 Apps banana seekh raha hoon
+- 🎮 Games banana mera shauk hai
+- 💻 Roz coding practice karta hoon
 - 📫 Mujhse yahan GitHub par jud sakte ho
